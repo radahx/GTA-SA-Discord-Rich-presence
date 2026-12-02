@@ -20,3 +20,4 @@ notes
  **Antivirus:** May trigger false-positive alerts due to PyInstaller and `pymem` 
 Steam Users If you own the Steam or newer versions, you must **downgrade your game to v1.0** for this tool to work.
 Definitive edition not work, only original 1.0 version.
+This project is currently in Beta If you encounter any bugs or issues, feel free to reach out to me on Discord: radahn.x
