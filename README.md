@@ -2,7 +2,7 @@
 Real-time Discord Rich Presence (RPC) for **GTA San Andreas v1.0 (US)** that displays your live **Money**, **Health (HP)**, and **Armor** on your Discord profile.
 
 *Made by **Radahn.x***
-![Önizleme](Ekran%20görüntüsü%202026-12-04%20074545.png)
+![Önizleme](ss1.png)
 ---
 
 features
